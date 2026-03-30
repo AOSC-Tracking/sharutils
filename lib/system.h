@@ -52,7 +52,7 @@ typedef enum {false = 0, true = 1} bool;
 #endif
 
 #if !HAVE_DECL_STRTOIMAX && !defined strtoimax
-intmax_t strtoimax ();
+intmax_t strtoimax (const char *nptr, char **endptr, int base);
 #endif
 
 #if HAVE_STRING_H
@@ -75,8 +75,8 @@ intmax_t strtoimax ();
 # include <unistd.h>
 #endif
 
-FILE *fdopen ();
-FILE *popen ();
+FILE *fdopen (int fd, const char *mode);
+FILE *popen (const char *command, const char *type);
 
 /* Global functions of the shar package.  */
 

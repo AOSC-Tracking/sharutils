@@ -110,7 +110,7 @@ static inline unsigned char to_uchar (char ch) { return ch; }
 #define IS_GRAPH(_c) (isprint (to_uchar (_c)) && !isspace (to_uchar (_c)))
 #endif
 
-struct tm *localtime ();
+struct tm *localtime (const time_t *timep);
 
 #if MSDOS
           /* 1 extra for CR.  */

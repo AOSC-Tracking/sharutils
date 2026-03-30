@@ -30,9 +30,7 @@
 `------------------------------------------*/
 
 static void
-write_encoded_bytes (group, file)
-     char *group;
-     FILE *file;
+write_encoded_bytes (char *group, FILE *file)
 {
   int c1, c2, c3, c4;
 
@@ -52,10 +50,7 @@ write_encoded_bytes (group, file)
 `--------------------------------------------------------------------*/
 
 static int
-read_raw_bytes (file, buffer, buffer_size)
-     FILE *file;
-     char *buffer;
-     int buffer_size;
+read_raw_bytes (FILE *file, char *buffer, int buffer_size)
 {
   int character;
   int counter;
@@ -75,9 +70,7 @@ read_raw_bytes (file, buffer, buffer_size)
 `----------------------------------------------------*/
 
 void
-copy_file_encoded (input, output)
-     FILE *input;
-     FILE *output;
+copy_file_encoded (FILE *input, FILE *output)
 {
   char buffer[LINE_BUFFER_SIZE];
   int counter;

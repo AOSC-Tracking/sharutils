@@ -82,7 +82,7 @@ static char const cright_years_z[] =
 #define UU_CHMOD(_n, _fd, _m)   chmod ((_n), UU_MODE_BITS(_m))
 #endif
 
-struct passwd *getpwnam ();
+struct passwd *getpwnam (const char *name);
 
 static uudecode_exit_code_t read_stduu(
         const char *inname, const char *outname);
