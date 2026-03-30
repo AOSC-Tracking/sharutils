@@ -107,10 +107,12 @@ uuencode_SOURCES = uuencode.c local.h $(encode_opt_code)
 if AMDEP
 uuencode-opts.c uuencode-opts.h : $(DEPDIR)/uuencode-opts.dep
 $(DEPDIR)/uuencode-opts.dep : uuencode-opts.def shar-std.def
+	$(MKDIR_P) $(DEPDIR)
 	$(AUTOGEN) $(ENCODE_DEP_ARG) uuencode-opts.def
 
 uudecode-opts.c uudecode-opts.h : $(DEPDIR)/uudecode-opts.dep
 $(DEPDIR)/uudecode-opts.dep : uudecode-opts.def shar-std.def
+	$(MKDIR_P) $(DEPDIR)
 	$(AUTOGEN) $(DECODE_DEP_ARG) uudecode-opts.def
 endif
 # AMDEP

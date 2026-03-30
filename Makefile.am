@@ -17,5 +17,5 @@
 ## Process this file with automake to produce Makefile.in.
 
 EXTRA_DIST      = config.rpath m4 $(DIST_ALPHA)
-SUBDIRS         = intl lib libopts src doc po tests
+SUBDIRS         = lib libopts src doc po tests
 ACLOCAL_AMFLAGS = -I m4

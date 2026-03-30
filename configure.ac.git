@@ -10,7 +10,7 @@ AC_USE_SYSTEM_EXTENSIONS
 AC_SUBST(DIST_ALPHA)
 AC_PROG_CC
 gl_EARLY
-AM_GNU_GETTEXT([no-libtool])
+AM_GNU_GETTEXT([external])
 AM_GNU_GETTEXT_VERSION([@GT-VER@])
 gl_INIT
 AC_PROG_INSTALL
@@ -106,7 +106,6 @@ AH_TOP([#define SHARUTILS_CONFIG_H 1])
 AH_BOTTOM([#endif /* SHARUTILS_CONFIG_H */])
 AC_CONFIG_FILES([
   doc/Makefile
-  intl/Makefile
   lib/Makefile
   po/Makefile.in
   src/Makefile
