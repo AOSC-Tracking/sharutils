@@ -75,10 +75,7 @@ init() {
     mkdir m4
     ln tests/sharutils.m4 m4/.
 
-    sharutils_version=$(
-        cd ${progsrc} || die "$progsrc directory is invalid"
-        test -d .git  || die "$progsrc directory is invalid"
-        ${gldir}/build-aux/git-version-gen ${progdir}/sharutils.ver)
+    sharutils_version=4.15.2
     sharutils_eaddr=$(autoconf -t 'AC_INIT:$3' configure.ac.git)
 
     autoconf_version=$(
